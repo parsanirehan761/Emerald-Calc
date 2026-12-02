@@ -24,6 +24,10 @@ Create a production build with `npm run build`, or serve that build locally with
 
 ## Project layout
 
+## show image
+<img width="392" height="857" alt="Screenshot 2026-12-02 122047" src="https://github.com/user-attachments/assets/9edd719b-2cc3-4623-8bae-3230b85336d4" />
+
+
 - `src/components/` — calculator display, keypad, history, scientific controls, and install UI.
 - `src/hooks/useCalculator.js` — calculator state and LocalStorage persistence.
 - `src/utils/calculator.js` — safe expression parser and number formatting.
